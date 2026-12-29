@@ -22,7 +22,7 @@ I build things from scratch, break systems to understand how they work, and push
 ---
 
 ### 📡 Connect With Me
-- **Instagram:** [@beingwckdd](https://instagram.com/nocturne.xii)
+- **Instagram:** [@nocturne.xii](https://instagram.com/nocturne.xii)
 - **Snapchat:** `soulthatrocks`
-- **GitHub:** [@username](https://github.com/lucifer33731)
+- **GitHub:** [@lucifer33731](https://github.com/lucifer33731)
 - **Website:** [https://lucifer33731.github.io](https://lucifer33731.github.io)
