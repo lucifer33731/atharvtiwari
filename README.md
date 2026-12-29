@@ -5,7 +5,7 @@
 
 I build things from scratch, break systems to understand how they work, and push limits both in the terminal and on the field. Whether I'm shipping Python tools, compounding a stock portfolio, or grinding through a marathon, I don't do half-measures.
 
-🌐 **Portfolio:** [username.github.io](https://username.github.io)
+🌐 **Portfolio:** [lucifer33731.github.io](https://lucifer33731.github.io)
 
 ---
 
@@ -22,7 +22,7 @@ I build things from scratch, break systems to understand how they work, and push
 ---
 
 ### 📡 Connect With Me
-- **Instagram:** [@beingwckdd](https://instagram.com/beingwckdd)
+- **Instagram:** [@beingwckdd](https://instagram.com/nocturne.xii)
 - **Snapchat:** `soulthatrocks`
-- **GitHub:** [@username](https://github.com/username)
-- **Website:** [https://username.github.io](https://username.github.io)
+- **GitHub:** [@username](https://github.com/lucifer33731)
+- **Website:** [https://lucifer33731.github.io](https://lucifer33731.github.io)
