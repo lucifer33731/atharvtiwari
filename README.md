@@ -5,7 +5,7 @@
 
 I build things from scratch, break systems to understand how they work, and push limits both in the terminal and on the field. Whether I'm shipping Python tools, compounding a stock portfolio, or grinding through a marathon, I don't do half-measures.
 
-🌐 **Portfolio:** [lucifer33731.github.io]([https://lucifer33731.github.io](https://github.com/lucifer33731/atharvtiwari.github.io))
+🌐 **Portfolio:** [[lucifer33731.github.io](https://github.com/lucifer33731/atharvtiwari.github.io)]([https://lucifer33731.github.io](https://github.com/lucifer33731/atharvtiwari.github.io))
 
 ---
 
@@ -25,4 +25,4 @@ I build things from scratch, break systems to understand how they work, and push
 - **Instagram:** [@nocturne.xii](https://instagram.com/nocturne.xii)
 - **Snapchat:** `soulthatrocks`
 - **GitHub:** [@lucifer33731](https://github.com/lucifer33731)
-- **Website:** [https://lucifer33731.github.io]([https://lucifer33731.github.io](https://github.com/lucifer33731/atharvtiwari.github.io))
+- **Website:** [[https://lucifer33731.github.io](https://github.com/lucifer33731/atharvtiwari.github.io)]([https://lucifer33731.github.io](https://github.com/lucifer33731/atharvtiwari.github.io))
